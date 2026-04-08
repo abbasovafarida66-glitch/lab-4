@@ -1,0 +1,14 @@
+html,body{
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: yellow;
+    background-image: url(https://imgs.search.brave.com/X-apkKhgsgCCrPngokcTMG5HBtpZAJpKmI2bqMPIfg0/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9kZXRl/Y3RpdmVwaWthY2h1/LnBva2Vtb24uY29t/L19pbWFnZXMvaG9t/ZS9mb290YWdlL2Nv/bm5lY3QtY2x1ZXMu/anBn);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: center;
+    background-attachment: fixed;
+}

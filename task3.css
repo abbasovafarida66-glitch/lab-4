@@ -1,0 +1,49 @@
+html,body{
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+}
+
+.card{
+    width: 380px;
+    background-color: white;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.phone-image {
+    width: 100%;
+    padding: 30px 30px 10px 30px;
+    background-color: white;
+}
+.phone-image img{
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.info{
+    padding: 0 20px;
+}
+
+.info h2 {
+    font-size: 28px;
+    margin: 15px 0 8px 0;
+    color: #1c1c1e;
+    font-weight: 600;
+}
+.info .price{
+    font-size: 24px;
+    font-weight: bold;
+    color: #34c759;
+    margin: 0;
+}
